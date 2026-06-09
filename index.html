@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+
+<html lang="ko">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>?ë°ëç±Ñëª</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <main class="game-container">
+
+    <div class="board-wrapper">
+
+      <canvas id="game-board" width="300" height="600" aria-label="?ë°ëç±Ñëª å¯ë¯ì« è¹ëë±¶"></canvas>
+
+      <div id="game-over-overlay" class="game-over-overlay hidden" aria-hidden="true">
+
+        <p class="game-over-text">å¯ë¯ì« ?ã»ì¾­</p>
+
+        <button id="restart-btn" type="button">?ã¼ë ?ìì</button>
+
+      </div>
+
+    </div>
+
+
+
+    <aside class="score-panel">
+
+      <h1 class="game-title">TETRIS</h1>
+
+      <section class="score-section next-section">
+
+        <h2>?ã¼ì¬</h2>
+
+        <canvas id="next-canvas" width="80" height="80" aria-label="?ã¼ì¬ éë¶¾ì¤ èªëªâè¹ë¿ë¦°"></canvas>
+
+      </section>
+
+      <section class="score-section">
+
+        <h2>?ë¨¯ë</h2>
+
+        <p id="score" class="score-value">0</p>
+
+      </section>
+
+      <section class="score-section">
+
+        <h2>?ëêº¼</h2>
+
+        <p id="level" class="score-value">1</p>
+
+      </section>
+
+      <section class="score-section">
+
+        <h2>?ì±ì¤</h2>
+
+        <p id="lines" class="score-value">0</p>
+
+      </section>
+
+    </aside>
+
+  </main>
+
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
+
